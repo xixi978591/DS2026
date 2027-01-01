@@ -1,69 +1,52 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
+# 构建目录与可执行文件
 build/
 Build/
 build-*/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.out
+*.o
+*.obj
+*.d
+*.gch
+*.pch
+*.dwo
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.a
+*.dll
+*.so
 
-# CMake generated files
+# IDE / 工程文件
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcodeproj/
+
+# CMake / 临时文件
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
 *.tmp
 *.log
 *.bak
 *.swp
+*.swo
 
-# vcpkg
-vcpkg_installed/
+# 示例数据与本地生成物（留在本地，不入库）
+exp/*/data/
+runs/
+*.tmp
 
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# 报告草稿（仓库只提交 report.pdf）
+*.docx
+~$*

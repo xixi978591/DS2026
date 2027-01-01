@@ -1,0 +1,18 @@
+#pragma once
+// mystl 汇总头文件，便于自检程序和实验入口一次性包含。
+#include "vector.h"
+#include "list.h"
+#include "stack.h"
+#include "queue.h"
+#include "bitmap.h"
+#include "binary_tree.h"
+#include "binary_heap.h"
+#include "leftist_heap.h"
+#include "graph_matrix.h"
+#include "bst.h"
+#include "avl.h"
+#include "splay.h"
+#include "rb_tree.h"
+#include "b_tree.h"
+#include "hash_table.h"
+#include "skip_list.h"
